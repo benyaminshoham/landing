@@ -528,13 +528,12 @@
       pointer-events: none;
     }
     .instructor-avatar {
-      width: 100px; height: 100px;
+      width: 200px; height: 200px;
       border-radius: 50%;
-      background: linear-gradient(135deg, var(--c-primary), #5b47e0);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 2.5rem; font-weight: 900; color: #fff;
+      object-fit: cover;
       flex-shrink: 0;
       border: 3px solid rgba(124,106,247,.4);
+      box-shadow: 0 0 24px rgba(124,106,247,.3);
     }
     .instructor-info h3 { font-size: 1.6rem; margin-bottom: .25rem; }
     .instructor-role {
@@ -1012,7 +1011,7 @@
       <div class="section-label reveal"><span>המרצה</span></div>
       <h2 class="reveal" style="margin-bottom:2rem;">מי מלמד?</h2>
       <div class="instructor-card reveal">
-        <div class="instructor-avatar">ב</div>
+        <img class="instructor-avatar" src="benyamin-profile.png" alt="בנימין שוהם">
         <div class="instructor-info">
           <h3>בנימין שוהם</h3>
           <div class="instructor-role">מייסד האקדמייה לוורדפרס</div>
@@ -1028,7 +1027,7 @@
               <div class="l">מעשי</div>
             </div>
             <div class="i-stat">
-              <div class="n">קבוצות<br>קטנות</div>
+              <div class="n">קבוצות קטנות</div>
               <div class="l">אינטימי ואישי</div>
             </div>
           </div>
